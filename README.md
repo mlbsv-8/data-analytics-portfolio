@@ -25,7 +25,7 @@ Analyzing marketing campaigns to identify
 effective advertising channels and budget
 allocation opportunities.
 
-[View Project](./01-marketing-campaign-analysis/)
+[View Project 1](data-analytics-portfolio/01-marketing-campaign-analysis)
 
 ### 2. E-commerce Conversion & Growth Analysis
 **Tools:** Python, SQL, Power BI
@@ -33,7 +33,7 @@ allocation opportunities.
 Exploring online shopping sessions to understand
 purchase behavior and conversion patterns.
 
-[View Project](./02-ecommerce-growth-analysis/)
+[View Project 2](data-analytics-portfolio/02-ecommerce-growth-analysis)
 
 ### 3. AI-Powered Customer Feedback Analysis
 **Tools:** Python, AI, Power BI
@@ -41,4 +41,4 @@ purchase behavior and conversion patterns.
 Using AI to categorize customer feedback
 and identify recurring customer issues.
 
-[View Project](./03-ai-customer-feedback/)
+[View Project 3](data-analytics-portfolio/03-ai-customer-feedback)
