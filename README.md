@@ -1,6 +1,6 @@
 # Data Analytics Portfolio
 
-Hi! I'm a professional with experience in
+Hi! I'm a data professional with experience in
 data migration, SQL, data quality, and business
 data management.
 
