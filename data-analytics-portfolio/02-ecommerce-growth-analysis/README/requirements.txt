@@ -1,0 +1,9 @@
+Project 2: E-commerce Conversion & Growth Analysis
+[Python + SQL + Power BI]
+
+Business question: Why do some website visits convert into purchases while others don't?
+
+This project is slightly more advanced because we'll incorporate Python to prepare the data before using SQL and Power BI.
+
+DATA
+This is a historical dataset published in 2018, with 12,330 sessions and a Revenue field indicating whether a session ended in a purchase. The UCI documentation reports no missing values in the source dataset.

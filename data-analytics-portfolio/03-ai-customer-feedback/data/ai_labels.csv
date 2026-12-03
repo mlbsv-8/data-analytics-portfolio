@@ -1,0 +1,51 @@
+ticket_id,ai_category,ai_sentiment,ai_explanation
+TCK-017121,Product Experience,Neutral,User asks how to locate and use the CSV export feature on the dashboards page.
+TCK-023536,Product Experience,Negative,"User expresses frustration with confusing dashboard UI and navigation, hurting their team's efficiency."
+TCK-004151,Feature Requests,Neutral,User asks when a Klaviyo integration connector will become available.
+TCK-015604,Product Experience,Neutral,User asks for guides or resources on how to build a new dashboard from scratch.
+TCK-020399,Billing & Payments,Neutral,User asks which features are included in their current Growth subscription plan.
+TCK-000855,Billing & Payments,Negative,User reports being double-charged on their Growth plan invoice and demands an urgent fix.
+TCK-011510,Product Experience,Negative,User finds the dashboard UI difficult to navigate and frustrating to locate information.
+TCK-020481,Product Experience,Neutral,User feels overwhelmed by options and asks how to start building a dashboard.
+TCK-002859,Technical Issues,Negative,User reports a critical lead-drop alert failing to trigger despite meeting the configured threshold.
+TCK-018635,Account & Access,Negative,Viewer lacks permissions to update a scheduled report sending to an ex-employee's email.
+TCK-019229,Account & Access,Neutral,User asks how to invite teammates and assign different workspace user roles.
+TCK-003949,Technical Issues,Negative,"User reports their daily scheduled GA4 report failed to arrive by email, disrupting their sync."
+TCK-009873,Integrations,Neutral,User asks for guidance and required details to connect their Salesforce account.
+TCK-010534,Product Experience,Negative,User reports the dashboard is confusing to navigate and suggests simplifying access to common features.
+TCK-005437,Technical Issues,Negative,User reports a daily Google Ads conversion alert failing to send notifications despite meeting conditions.
+TCK-000283,Feature Requests,Negative,"User asks if Slack alert notifications are available, expressing frustration with checking emails."
+TCK-012265,Technical Issues,Negative,User reports a scheduled report unexpectedly sending to an unlisted personal email address.
+TCK-013475,Integrations,Negative,"User reports Google Ads and GA4 connectors failing to sync for six hours, causing stale data."
+TCK-023769,Integrations,Negative,"User reports their GA4 connector hasn't synced for three days, showing stale data and blocking reporting."
+TCK-010323,Integrations,Neutral,User asks where to reauthorize an expired data connector.
+TCK-001811,Account & Access,Neutral,User asks how to add team members to a workspace and configure their permissions.
+TCK-009920,Product Experience,Neutral,User feels lost starting a new dashboard and requests tutorials or examples to begin.
+TCK-008748,Integrations,Neutral,User asks where to start and how to set up a HubSpot integration.
+TCK-004029,Billing & Payments,Negative,User has outgrown the Starter plan and needs an upgrade because it blocks reporting.
+TCK-018618,Product Experience,Neutral,User receives frequent GA4 alerts and needs help adjusting threshold settings on Starter plan.
+TCK-023361,Product Experience,Neutral,User asks how to export a report to CSV after failing to locate it.
+TCK-023110,Product Experience,Negative,User finds the dashboard UI confusing and struggles to find what they need.
+TCK-023436,Product Experience,Neutral,User asks about the default attribution model used by Polaris on the Growth plan.
+TCK-004563,Product Experience,Neutral,User asks how to export a report to CSV after failing to find it.
+TCK-016239,Technical Issues,Negative,User reports inaccurate Google Ads and GA4 dashboard numbers blocking decisions and requests immediate help.
+TCK-023498,Product Experience,Negative,"User finds the dashboard messy, hard to understand, and frustratingly time-consuming to navigate."
+TCK-014194,Integrations,Neutral,User asks how to locate and retrieve HubSpot credentials to authorize the Polaris connector.
+TCK-008530,Account & Access,Neutral,User asks how to invite new team members to their workspace and assign specific roles.
+TCK-016099,Account & Access,Negative,User expresses confusion about how to add members to their workspace and assign permissions.
+TCK-019383,Technical Issues,Negative,User reports inaccurate Google Ads and GA4 dashboard numbers preventing them from completing their report.
+TCK-011410,Integrations,Neutral,User's GA4 data stopped syncing and asks how to resolve an admin permission error.
+TCK-015288,Technical Issues,Negative,User believes their scheduled report was sent to the wrong recipient and needs help.
+TCK-002344,Technical Issues,Negative,User expresses frustration that a chart on their dashboard is malfunctioning again.
+TCK-001460,Integrations,Negative,User reports stale workspace data due to lagging GA4 and Google Ads connector syncs.
+TCK-008737,Technical Issues,Negative,User reports a scheduled GA4 report sending to the wrong email address despite checking settings.
+TCK-010340,Product Experience,Neutral,User asks which attribution model is used and where to find it in settings.
+TCK-010277,Feature Requests,Neutral,User asks for an update on the availability of a TikTok Ads connector.
+TCK-019172,Account & Access,Neutral,User asks how to check and change a team member's Viewer role in Polaris.
+TCK-008266,Product Experience,Neutral,User asks for guidance on how to get started building a dashboard from scratch.
+TCK-012000,Integrations,Neutral,User asks how to connect TikTok Ads because the setup process is unclear.
+TCK-010104,Product Experience,Neutral,User asks where to find the option to export a report as a CSV file.
+TCK-008609,Account & Access,Neutral,User asks how to invite team members to their workspace and assign the analyst role.
+TCK-002394,Product Experience,Negative,User feels overwhelmed by interface complexity and asks how to build a dashboard from scratch.
+TCK-018724,Integrations,Neutral,User asks where to find clear setup steps for the HubSpot connector.
+TCK-004306,Account & Access,Neutral,User reports a teammate was assigned the wrong role and cannot view Google Ads data.

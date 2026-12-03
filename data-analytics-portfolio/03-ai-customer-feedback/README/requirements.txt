@@ -1,0 +1,11 @@
+Project 3: AI-Powered Customer Feedback Analysis
+Python + AI + Power BI
+
+Business question: How can a company use AI to identify recurring customer problems?
+
+It combines traditional analytics with a practical AI workflow.
+You don't need to train a machine learning model from scratch or build an AI chatbot. Instead, you'll show how AI can make unstructured customer feedback easier to analyze.
+
+DATA
+The dataset includes ticket text, support categories, customer sentiment labels, priority, channel, and ticket creation dates. It's licensed under CC BY-SA 4.0, so include attribution and respect its license when sharing derived data.
+
